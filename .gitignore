@@ -1,0 +1,18 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+*.a
+
+# CodeBlocks generated files
+*.layout
+*.depend
+bin/
+obj/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
